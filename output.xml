@@ -1,154 +1,257 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<robot generator="Robot 7.4.1 (Python 3.14.0 on win32)" generated="2026-02-13T13:24:21.894427" rpa="false" schemaversion="5">
+<robot generator="Robot 7.4.1 (Python 3.14.0 on win32)" generated="2026-02-13T13:51:57.499700" rpa="false" schemaversion="5">
 <suite id="s1" name="Quitz" source="C:\Users\crakp\quitz">
 <suite id="s1-s1" name="testRF02" source="C:\Users\crakp\quitz\testRF02.robot">
 <kw name="Open Browser" owner="SeleniumLibrary" type="SETUP">
-<msg time="2026-02-13T13:24:22.429720" level="INFO">Opening browser 'Chrome' to base url 'https://chiangmuan.igovapp.com/'.</msg>
+<msg time="2026-02-13T13:51:57.825746" level="INFO">Opening browser 'Chrome' to base url 'https://chiangmuan.igovapp.com/'.</msg>
 <arg>https://chiangmuan.igovapp.com/</arg>
 <arg>Chrome</arg>
 <doc>Opens a new browser instance to the optional ``url``.</doc>
-<status status="PASS" start="2026-02-13T13:24:22.428993" elapsed="38.132275"/>
+<status status="PASS" start="2026-02-13T13:51:57.825474" elapsed="23.764428"/>
 </kw>
-<test id="s1-s1-t1" name="F01_Login" line="46">
+<test id="s1-s1-t1" name="F01.1_TC1_Login_Success" line="35">
 <kw name="Login With LINE (QR Code)">
 <kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
 <arg>${LOGIN_PAGE_BTN}</arg>
 <arg>15s</arg>
 <doc>Waits until the element ``locator`` is visible.</doc>
-<status status="PASS" start="2026-02-13T13:25:00.564594" elapsed="0.022458"/>
+<status status="PASS" start="2026-02-13T13:52:21.593718" elapsed="0.052845"/>
 </kw>
 <kw name="Click Element" owner="SeleniumLibrary">
-<msg time="2026-02-13T13:25:00.587613" level="INFO">Clicking element 'xpath=//*[@id="root"]/div/nav/header/div/a[1]'.</msg>
+<msg time="2026-02-13T13:52:21.647268" level="INFO">Clicking element 'xpath=//a[contains(., 'เข้าสู่ระบบ')]'.</msg>
 <arg>${LOGIN_PAGE_BTN}</arg>
 <doc>Click the element identified by ``locator``.</doc>
-<status status="PASS" start="2026-02-13T13:25:00.587288" elapsed="2.369421"/>
+<status status="PASS" start="2026-02-13T13:52:21.646872" elapsed="1.752885"/>
 </kw>
 <kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
 <arg>${QR_MODE_BTN}</arg>
 <arg>15s</arg>
 <doc>Waits until the element ``locator`` is visible.</doc>
-<status status="PASS" start="2026-02-13T13:25:02.956952" elapsed="0.017023"/>
+<status status="PASS" start="2026-02-13T13:52:23.400127" elapsed="0.286743"/>
 </kw>
 <kw name="Click Element" owner="SeleniumLibrary">
-<msg time="2026-02-13T13:25:02.974546" level="INFO">Clicking element 'xpath=//*[@id="app"]/div/div/div/div[2]/div/div[2]/a'.</msg>
+<msg time="2026-02-13T13:52:23.687567" level="INFO">Clicking element 'xpath=//a[contains(@href, 'line')]'.</msg>
 <arg>${QR_MODE_BTN}</arg>
 <doc>Click the element identified by ``locator``.</doc>
-<status status="PASS" start="2026-02-13T13:25:02.974245" elapsed="0.070012"/>
+<status status="PASS" start="2026-02-13T13:52:23.687171" elapsed="0.135244"/>
 </kw>
 <kw name="Pause Execution" owner="Dialogs">
-<arg>กรุณาสแกน QR Code ด้วย LINE แล้วกด OK เพื่อดำเนินการต่อ</arg>
+<arg>กรุณาสแกน QR Code ในมือถือให้สำเร็จ แล้วค่อยกด OK</arg>
 <doc>Pauses execution until user clicks ``Ok`` button.</doc>
-<status status="PASS" start="2026-02-13T13:25:03.044438" elapsed="12.843044"/>
+<status status="PASS" start="2026-02-13T13:52:23.822674" elapsed="40.821616"/>
 </kw>
-<kw name="Run Keyword And Ignore Error" owner="BuiltIn">
-<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
-<msg time="2026-02-13T13:25:26.075988" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="selenium-screenshot-1.png"&gt;&lt;img src="selenium-screenshot-1.png" width="800px"&gt;&lt;/a&gt;</msg>
-<msg time="2026-02-13T13:25:26.076349" level="FAIL">Element 'xpath=//*[@id="app"]/div/div/div/div/div/div[2]/div/div[3]/button' not visible after 10 seconds.</msg>
-<arg>${LINE_CONFIRM_BTN}</arg>
-<arg>10s</arg>
-<doc>Waits until the element ``locator`` is visible.</doc>
-<status status="FAIL" start="2026-02-13T13:25:15.888501" elapsed="10.191822">Element 'xpath=//*[@id="app"]/div/div/div/div/div/div[2]/div/div[3]/button' not visible after 10 seconds.</status>
-</kw>
-<arg>Wait Until Element Is Visible</arg>
-<arg>${LINE_CONFIRM_BTN}</arg>
-<arg>10s</arg>
-<doc>Runs the given keyword with the given arguments and ignores possible error.</doc>
-<status status="PASS" start="2026-02-13T13:25:15.887754" elapsed="10.192718"/>
-</kw>
-<kw name="Run Keyword And Ignore Error" owner="BuiltIn">
-<kw name="Click Element" owner="SeleniumLibrary">
-<msg time="2026-02-13T13:25:26.081185" level="INFO">Clicking element 'xpath=//*[@id="app"]/div/div/div/div/div/div[2]/div/div[3]/button'.</msg>
-<msg time="2026-02-13T13:25:26.131715" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="selenium-screenshot-2.png"&gt;&lt;img src="selenium-screenshot-2.png" width="800px"&gt;&lt;/a&gt;</msg>
-<msg time="2026-02-13T13:25:26.131862" level="FAIL">Element with locator 'xpath=//*[@id="app"]/div/div/div/div/div/div[2]/div/div[3]/button' not found.</msg>
-<arg>${LINE_CONFIRM_BTN}</arg>
-<doc>Click the element identified by ``locator``.</doc>
-<status status="FAIL" start="2026-02-13T13:25:26.081012" elapsed="0.053230">Element with locator 'xpath=//*[@id="app"]/div/div/div/div/div/div[2]/div/div[3]/button' not found.</status>
-</kw>
-<arg>Click Element</arg>
-<arg>${LINE_CONFIRM_BTN}</arg>
-<doc>Runs the given keyword with the given arguments and ignores possible error.</doc>
-<status status="PASS" start="2026-02-13T13:25:26.080662" elapsed="0.053673"/>
-</kw>
-<status status="PASS" start="2026-02-13T13:25:00.564128" elapsed="25.570269"/>
-</kw>
-<kw name="Log" owner="BuiltIn">
-<msg time="2026-02-13T13:25:26.134982" level="INFO">Login success</msg>
-<arg>Login success</arg>
-<doc>Logs the given message with the given level.</doc>
-<status status="PASS" start="2026-02-13T13:25:26.134688" elapsed="0.000360"/>
-</kw>
-<doc>ทดสอบการเข้าสู่ระบบด้วย LINE QR Code (Manual Scan)</doc>
-<status status="PASS" start="2026-02-13T13:25:00.562294" elapsed="25.573118"/>
-</test>
-<test id="s1-s1-t2" name="F02_View_Health_Checkup_History" line="51">
-<kw name="Open Health Check-up History Page">
-<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
-<msg time="2026-02-13T13:25:46.372060" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="selenium-screenshot-3.png"&gt;&lt;img src="selenium-screenshot-3.png" width="800px"&gt;&lt;/a&gt;</msg>
-<msg time="2026-02-13T13:25:46.372248" level="FAIL">Element 'xpath=//*[@id="root"]/div/main/section/div[3]/div[2]/div/div/a[1]/div' not visible after 20 seconds.</msg>
-<arg>${SERVICE_CARD}</arg>
+<kw name="Wait Until Page Contains" owner="SeleniumLibrary">
+<arg>บริการ</arg>
 <arg>20s</arg>
-<doc>Waits until the element ``locator`` is visible.</doc>
-<status status="FAIL" start="2026-02-13T13:25:26.137299" elapsed="20.235660">Element 'xpath=//*[@id="root"]/div/main/section/div[3]/div[2]/div/div/a[1]/div' not visible after 20 seconds.</status>
+<doc>Waits until ``text`` appears on the current page.</doc>
+<status status="PASS" start="2026-02-13T13:53:04.644618" elapsed="0.037220"/>
 </kw>
-<kw name="Click Element" owner="SeleniumLibrary">
-<arg>${SERVICE_CARD}</arg>
-<doc>Click the element identified by ``locator``.</doc>
-<status status="NOT RUN" start="2026-02-13T13:25:46.373170" elapsed="0.000029"/>
-</kw>
-<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
-<arg>${HISTORY_ICON}</arg>
-<arg>20s</arg>
-<doc>Waits until the element ``locator`` is visible.</doc>
-<status status="NOT RUN" start="2026-02-13T13:25:46.373257" elapsed="0.000014"/>
-</kw>
-<kw name="Click Element" owner="SeleniumLibrary">
-<arg>${HISTORY_ICON}</arg>
-<doc>Click the element identified by ``locator``.</doc>
-<status status="NOT RUN" start="2026-02-13T13:25:46.373319" elapsed="0.000012"/>
-</kw>
-<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
-<arg>${CHECK_HISTORY_BTN}</arg>
-<arg>20s</arg>
-<doc>Waits until the element ``locator`` is visible.</doc>
-<status status="NOT RUN" start="2026-02-13T13:25:46.373374" elapsed="0.000011"/>
-</kw>
-<kw name="Click Element" owner="SeleniumLibrary">
-<arg>${CHECK_HISTORY_BTN}</arg>
-<doc>Click the element identified by ``locator``.</doc>
-<status status="NOT RUN" start="2026-02-13T13:25:46.373426" elapsed="0.000011"/>
+<status status="PASS" start="2026-02-13T13:52:21.592903" elapsed="43.089100"/>
 </kw>
 <kw name="Page Should Contain" owner="SeleniumLibrary">
-<arg>ประวัติ</arg>
+<msg time="2026-02-13T13:53:04.694640" level="INFO">Current page contains text 'บริการ'.</msg>
+<arg>บริการ</arg>
 <doc>Verifies that current page contains ``text``.</doc>
-<status status="NOT RUN" start="2026-02-13T13:25:46.373481" elapsed="0.000011"/>
-</kw>
-<status status="FAIL" start="2026-02-13T13:25:26.137054" elapsed="20.236611">Element 'xpath=//*[@id="root"]/div/main/section/div[3]/div[2]/div/div/a[1]/div' not visible after 20 seconds.</status>
+<status status="PASS" start="2026-02-13T13:53:04.682489" elapsed="0.012283"/>
 </kw>
 <kw name="Log" owner="BuiltIn">
-<arg>View Health Check-up History success</arg>
+<msg time="2026-02-13T13:53:04.695687" level="INFO">Login success and Home page displayed</msg>
+<arg>Login success and Home page displayed</arg>
 <doc>Logs the given message with the given level.</doc>
-<status status="NOT RUN" start="2026-02-13T13:25:46.373912" elapsed="0.000042"/>
+<status status="PASS" start="2026-02-13T13:53:04.695235" elapsed="0.000515"/>
 </kw>
-<doc>ทดสอบการดูประวัติการตรวจสุขภาพ</doc>
-<status status="FAIL" start="2026-02-13T13:25:26.136064" elapsed="20.238367">Element 'xpath=//*[@id="root"]/div/main/section/div[3]/div[2]/div/div/a[1]/div' not visible after 20 seconds.</status>
+<doc>ทดสอบการเข้าสู่ระบบสำเร็จ (ตามตารางเคส F01.1)</doc>
+<status status="PASS" start="2026-02-13T13:52:21.590438" elapsed="43.105605"/>
+</test>
+<test id="s1-s1-t2" name="F01.2_TC2_Login_No_Scan" line="41">
+<kw name="Go To" owner="SeleniumLibrary" type="SETUP">
+<msg time="2026-02-13T13:53:04.698235" level="INFO">Opening url 'https://chiangmuan.igovapp.com/login'</msg>
+<arg>https://chiangmuan.igovapp.com/login</arg>
+<doc>Navigates the current browser window to the provided ``url``.</doc>
+<status status="PASS" start="2026-02-13T13:53:04.698039" elapsed="1.898230"/>
+</kw>
+<kw name="Wait Until Page Contains" owner="SeleniumLibrary">
+<msg time="2026-02-13T13:53:18.627092" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="selenium-screenshot-6.png"&gt;&lt;img src="selenium-screenshot-6.png" width="800px"&gt;&lt;/a&gt;</msg>
+<msg time="2026-02-13T13:53:18.627557" level="FAIL">Text 'LINE' did not appear in 10 seconds.</msg>
+<arg>LINE</arg>
+<arg>10s</arg>
+<doc>Waits until ``text`` appears on the current page.</doc>
+<status status="FAIL" start="2026-02-13T13:53:06.596977" elapsed="12.034908">Text 'LINE' did not appear in 10 seconds.</status>
+</kw>
+<kw name="Location Should Contain" owner="SeleniumLibrary">
+<arg>login</arg>
+<doc>Verifies that the current URL contains ``expected``.</doc>
+<status status="NOT RUN" start="2026-02-13T13:53:18.632514" elapsed="0.000077"/>
+</kw>
+<kw name="Log" owner="BuiltIn">
+<arg>User stays on login page as expected</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="NOT RUN" start="2026-02-13T13:53:18.632970" elapsed="0.000063"/>
+</kw>
+<doc>ทดสอบกรณีไม่สแกน QR Code (ตามตารางเคส F01.2)</doc>
+<status status="FAIL" start="2026-02-13T13:53:04.696707" elapsed="13.936830">Text 'LINE' did not appear in 10 seconds.</status>
+</test>
+<test id="s1-s1-t3" name="F02.1_TC1_View_History_With_Data" line="49">
+<kw name="Open Health Check-up History Page">
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<msg time="2026-02-13T13:53:38.764193" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="selenium-screenshot-7.png"&gt;&lt;img src="selenium-screenshot-7.png" width="800px"&gt;&lt;/a&gt;</msg>
+<msg time="2026-02-13T13:53:38.764407" level="FAIL">Element 'xpath=//div[contains(text(), 'ตรวจสุขภาพ')]' not visible after 20 seconds.</msg>
+<arg>${SERVICE_CARD}</arg>
+<arg>20s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="FAIL" start="2026-02-13T13:53:18.636598" elapsed="20.128932">Element 'xpath=//div[contains(text(), 'ตรวจสุขภาพ')]' not visible after 20 seconds.</status>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<arg>${SERVICE_CARD}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="NOT RUN" start="2026-02-13T13:53:38.765764" elapsed="0.000041"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${HISTORY_ICON}</arg>
+<arg>20s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="NOT RUN" start="2026-02-13T13:53:38.765891" elapsed="0.000021"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<arg>${HISTORY_ICON}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="NOT RUN" start="2026-02-13T13:53:38.765983" elapsed="0.000017"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${CHECK_HISTORY_BTN}</arg>
+<arg>20s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="NOT RUN" start="2026-02-13T13:53:38.766061" elapsed="0.000017"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<arg>${CHECK_HISTORY_BTN}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="NOT RUN" start="2026-02-13T13:53:38.766140" elapsed="0.000015"/>
+</kw>
+<status status="FAIL" start="2026-02-13T13:53:18.636119" elapsed="20.130183">Element 'xpath=//div[contains(text(), 'ตรวจสุขภาพ')]' not visible after 20 seconds.</status>
+</kw>
+<kw name="Wait Until Page Contains" owner="SeleniumLibrary">
+<arg>ประวัติ</arg>
+<arg>20s</arg>
+<doc>Waits until ``text`` appears on the current page.</doc>
+<status status="NOT RUN" start="2026-02-13T13:53:38.766639" elapsed="0.000045"/>
+</kw>
+<kw name="Page Should Not Contain" owner="SeleniumLibrary">
+<arg>ไม่พบข้อมูล</arg>
+<doc>Verifies the current page does not contain ``text``.</doc>
+<status status="NOT RUN" start="2026-02-13T13:53:38.766912" elapsed="0.000034"/>
+</kw>
+<kw name="Capture Page Screenshot" owner="SeleniumLibrary">
+<arg>history_with_data.png</arg>
+<doc>Takes a screenshot of the current page and embeds it into a log file.</doc>
+<status status="NOT RUN" start="2026-02-13T13:53:38.767128" elapsed="0.000065"/>
+</kw>
+<doc>ทดสอบการดูประวัติเมื่อมีข้อมูล (ตามตารางเคส F02.1)</doc>
+<status status="FAIL" start="2026-02-13T13:53:18.634498" elapsed="20.132972">Element 'xpath=//div[contains(text(), 'ตรวจสุขภาพ')]' not visible after 20 seconds.</status>
+</test>
+<test id="s1-s1-t4" name="F02.2_TC2_View_History_No_Data" line="57">
+<kw name="Open Health Check-up History Page">
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<msg time="2026-02-13T13:53:59.055759" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="selenium-screenshot-8.png"&gt;&lt;img src="selenium-screenshot-8.png" width="800px"&gt;&lt;/a&gt;</msg>
+<msg time="2026-02-13T13:53:59.056052" level="FAIL">Element 'xpath=//div[contains(text(), 'ตรวจสุขภาพ')]' not visible after 20 seconds.</msg>
+<arg>${SERVICE_CARD}</arg>
+<arg>20s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="FAIL" start="2026-02-13T13:53:38.769727" elapsed="20.287941">Element 'xpath=//div[contains(text(), 'ตรวจสุขภาพ')]' not visible after 20 seconds.</status>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<arg>${SERVICE_CARD}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="NOT RUN" start="2026-02-13T13:53:59.058007" elapsed="0.000059"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${HISTORY_ICON}</arg>
+<arg>20s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="NOT RUN" start="2026-02-13T13:53:59.058198" elapsed="0.000033"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<arg>${HISTORY_ICON}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="NOT RUN" start="2026-02-13T13:53:59.058350" elapsed="0.000034"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${CHECK_HISTORY_BTN}</arg>
+<arg>20s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="NOT RUN" start="2026-02-13T13:53:59.058491" elapsed="0.000029"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<arg>${CHECK_HISTORY_BTN}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="NOT RUN" start="2026-02-13T13:53:59.058621" elapsed="0.000028"/>
+</kw>
+<status status="FAIL" start="2026-02-13T13:53:38.769393" elapsed="20.289422">Element 'xpath=//div[contains(text(), 'ตรวจสุขภาพ')]' not visible after 20 seconds.</status>
+</kw>
+<kw name="Wait Until Page Contains" owner="SeleniumLibrary">
+<arg>ไม่พบข้อมูล</arg>
+<arg>20s</arg>
+<doc>Waits until ``text`` appears on the current page.</doc>
+<status status="NOT RUN" start="2026-02-13T13:53:59.059210" elapsed="0.000053"/>
+</kw>
+<kw name="Capture Page Screenshot" owner="SeleniumLibrary">
+<arg>history_no_data.png</arg>
+<doc>Takes a screenshot of the current page and embeds it into a log file.</doc>
+<status status="NOT RUN" start="2026-02-13T13:53:59.059581" elapsed="0.000054"/>
+</kw>
+<doc>ทดสอบกรณีไม่มีข้อมูลสุขภาพ (ตามตารางเคส F02.2)</doc>
+<status status="FAIL" start="2026-02-13T13:53:38.768105" elapsed="20.291963">Element 'xpath=//div[contains(text(), 'ตรวจสุขภาพ')]' not visible after 20 seconds.</status>
+</test>
+<test id="s1-s1-t5" name="F02.3_TC3_View_Detail" line="64">
+<kw name="Run Keyword And Ignore Error" owner="BuiltIn">
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-02-13T13:53:59.063694" level="INFO">Clicking element 'xpath=(//a[contains(@href, 'detail')])[1]'.</msg>
+<msg time="2026-02-13T13:53:59.216644" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="selenium-screenshot-9.png"&gt;&lt;img src="selenium-screenshot-9.png" width="800px"&gt;&lt;/a&gt;</msg>
+<msg time="2026-02-13T13:53:59.216825" level="FAIL">Element with locator 'xpath=(//a[contains(@href, 'detail')])[1]' not found.</msg>
+<arg>xpath=(//a[contains(@href, 'detail')])[1]</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="FAIL" start="2026-02-13T13:53:59.063341" elapsed="0.156709">Element with locator 'xpath=(//a[contains(@href, 'detail')])[1]' not found.</status>
+</kw>
+<arg>Click Element</arg>
+<arg>xpath=(//a[contains(@href, 'detail')])[1]</arg>
+<doc>Runs the given keyword with the given arguments and ignores possible error.</doc>
+<status status="PASS" start="2026-02-13T13:53:59.062504" elapsed="0.157770"/>
+</kw>
+<kw name="Run Keyword And Ignore Error" owner="BuiltIn">
+<kw name="Wait Until Page Contains" owner="SeleniumLibrary">
+<msg time="2026-02-13T13:54:09.403668" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="selenium-screenshot-10.png"&gt;&lt;img src="selenium-screenshot-10.png" width="800px"&gt;&lt;/a&gt;</msg>
+<msg time="2026-02-13T13:54:09.403953" level="FAIL">Text 'ผลการตรวจ' did not appear in 10 seconds.</msg>
+<arg>ผลการตรวจ</arg>
+<arg>10s</arg>
+<doc>Waits until ``text`` appears on the current page.</doc>
+<status status="FAIL" start="2026-02-13T13:53:59.221313" elapsed="10.184172">Text 'ผลการตรวจ' did not appear in 10 seconds.</status>
+</kw>
+<arg>Wait Until Page Contains</arg>
+<arg>ผลการตรวจ</arg>
+<arg>10s</arg>
+<doc>Runs the given keyword with the given arguments and ignores possible error.</doc>
+<status status="PASS" start="2026-02-13T13:53:59.220700" elapsed="10.184956"/>
+</kw>
+<doc>ทดสอบการดูรายละเอียดผลตรวจ (ตามตารางเคส F02.3)</doc>
+<status status="PASS" start="2026-02-13T13:53:59.060994" elapsed="10.345058"/>
 </test>
 <kw name="Close Browser" owner="SeleniumLibrary" type="TEARDOWN">
 <doc>Closes the current browser.</doc>
-<status status="PASS" start="2026-02-13T13:25:46.375505" elapsed="2.187742"/>
+<status status="PASS" start="2026-02-13T13:54:09.407150" elapsed="2.333303"/>
 </kw>
-<status status="FAIL" start="2026-02-13T13:24:21.932877" elapsed="86.630488"/>
+<status status="FAIL" start="2026-02-13T13:51:57.564713" elapsed="134.175866"/>
 </suite>
-<status status="FAIL" start="2026-02-13T13:24:21.895986" elapsed="86.668485"/>
+<status status="FAIL" start="2026-02-13T13:51:57.505579" elapsed="134.236140"/>
 </suite>
 <statistics>
 <total>
-<stat pass="1" fail="1" skip="0">All Tests</stat>
+<stat pass="2" fail="3" skip="0">All Tests</stat>
 </total>
 <tag>
 </tag>
 <suite>
-<stat name="Quitz" id="s1" pass="1" fail="1" skip="0">Quitz</stat>
-<stat name="testRF02" id="s1-s1" pass="1" fail="1" skip="0">Quitz.testRF02</stat>
+<stat name="Quitz" id="s1" pass="2" fail="3" skip="0">Quitz</stat>
+<stat name="testRF02" id="s1-s1" pass="2" fail="3" skip="0">Quitz.testRF02</stat>
 </suite>
 </statistics>
 <errors>
